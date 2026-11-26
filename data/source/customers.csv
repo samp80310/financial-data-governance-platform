@@ -1,0 +1,11 @@
+customer_id,first_name,last_name,email,phone,date_of_birth,country
+C001,Test,Customer01,customer01@example.com,0000000001,1990-05-12,India
+C002,Test,Customer02,customer02@example.com,0000000002,1988-08-21,India
+C003,Test,Customer03,customer03@example.com,0000000003,1992-03-15,India
+C004,Test,Customer04,customer04@example.com,0000000004,1995-11-09,India
+C005,Test,Customer05,customer05@example.com,0000000005,1985-01-30,South Africa
+C006,Test,Customer06,customer06@example.com,0000000006,1991-07-18,South Africa
+C007,Test,Customer07,invalid-email,0000000007,1987-04-25,South Africa
+C008,Test,Customer08,customer08@example.com,,1993-09-14,India
+C009,Test,Customer01,customer01@example.com,0000000001,1990-05-12,India
+C010,,,,0000000010,1994-12-02,India

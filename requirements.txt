@@ -1,0 +1,9 @@
+pandas
+numpy
+sqlalchemy
+psycopg[binary]
+streamlit
+plotly
+python-dotenv
+pytest
+great-expectations
