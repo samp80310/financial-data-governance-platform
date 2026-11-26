@@ -1,5 +1,9 @@
 # Financial Data Governance and Quality Management Platform
+## Dashboard Preview
 
+The Streamlit dashboard provides an overview of registered data assets, active data quality rules, quality pass rates, and failed validation checks.
+
+![Financial Data Governance Dashboard](docs/images/data-quality-dashboard.png)
 
 
 ## Project Overview
